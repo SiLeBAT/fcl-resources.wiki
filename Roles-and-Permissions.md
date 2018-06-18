@@ -1,8 +1,14 @@
 ## Users
-The MiBi System supports two broad user types:
-1. Special Users
-2. Institute Users
+The FCL-System supports the following roles:
+1. Administrator
+2. (Data) manager
+3. Task Force
+4. Responsible authority
+5. Data collector
 
+The administrator is able to create new cases / outbreaks. Within an outbreak further roles are associated with further users.
+
+end edit other users with their roles.
 The Special users can have one of two specific roles: Super User or Anonymous.  All other Users are considered Institute Users.  These users belong to a specific institute and are assigned one of the Institute User Roles
 
 ## The MiBi Roles
