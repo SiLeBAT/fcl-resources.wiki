@@ -1,4 +1,4 @@
-## Users
+## Roles
 The FCL-System supports the following roles:
 1. Administrator
 2. (Data) manager
@@ -6,10 +6,8 @@ The FCL-System supports the following roles:
 4. Responsible authority
 5. Data collector
 
-The administrator is able to create new cases / outbreaks. Within an outbreak further roles are associated with further users.
+The administrator is able to create new cases / outbreaks. Within an outbreak further roles are associated with further users. On top there is the manager of the case. The manager is able to validate new users and assiciate their role. The manager is also the manager for all data collection issues. The role "Task Force" are the scientists that are able to view and analyze all data. "Responsible authority" may consist of several layers. These authorities are the legal links to the "data collectors", e.g. a German Bundesland rules as authority for local authorities that are finally responsible for data collection. There may be several aurthorities in between the data manager and the data collector. All data collectors and responsible authorities are allowed to view and analyze only the data they are resposible for.
 
-end edit other users with their roles.
-The Special users can have one of two specific roles: Super User or Anonymous.  All other Users are considered Institute Users.  These users belong to a specific institute and are assigned one of the Institute User Roles
 
 ## The MiBi Roles
 ### Super User
