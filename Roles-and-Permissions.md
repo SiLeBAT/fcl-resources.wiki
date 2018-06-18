@@ -17,6 +17,6 @@ Data collectors are realizing the data collection at local level. Data collector
 
 
 
-## Fields for users:
+## Fields for users
 
 name; email (=login); phone number; institution; access rights; password
