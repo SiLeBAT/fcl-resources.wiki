@@ -16,21 +16,6 @@ Responsible authorities are allowed to view and analyze only the data they are r
 Data collectors are realizing the data collection at local level. Data collectors are allowed to view and analyze only the data they have collected.
 
 
-## Table of Roles and Permissions
-| Operation | Anon | Super User | Institute Super User | Privileged User | User |
-| -- | -- | -- | -- | -- | -- |
-| Promote/Demote to/from Institute Super User |  | :heavy_check_mark: |  |  |  |
-| Promote/Demote to/from  Privileged User |  | :heavy_check_mark: | :heavy_check_mark: |  |  |
-| Add as User |  | :heavy_check_mark: |  :heavy_check_mark: |  |  |
-| Validate Dataset | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Send Dataset to BfR | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  
-| Operate on own Dataset | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  
-| Operate on institute Dataset | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  |  
-| View Results of own Dataset | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  
-| View Results of institute Dataset | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  |  
-| Edit own profile| | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  
-| Edit Institute profile| | :heavy_check_mark: | :heavy_check_mark: |  |  |  
-
 
 ### Fields for users:
 
